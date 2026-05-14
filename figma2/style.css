@@ -1,0 +1,271 @@
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    
+    }
+
+    body{
+      background:white;
+    }
+
+    
+
+    .tepa-qism{
+      background:black;
+      color:white;
+      padding:30px 80px;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-bottom:80px;
+    }
+
+    nav ul{
+      display:flex;
+      gap:30px;
+      list-style:none;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-size:14px;
+    }
+
+    .logo{
+      font-size:25px;
+    }
+
+    .logo span{
+      color:purple;
+    }
+
+    .tepaning-kontenti{
+      text-align:center;
+    }
+
+    .tepaning-kontenti h1{
+      font-size:55px;
+      margin-bottom:20px;
+    }
+
+    .purple{
+      color:purple;
+    }
+
+    .tepaning-kontenti p{
+      width:600px;
+      margin:auto;
+      line-height:28px;
+      color:grey;
+    }
+
+    .tugma{
+      margin-top:30px;
+      padding:15px 35px;
+      border:none;
+      background:purple;
+      color:white;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+      
+    }
+
+    .kartalar{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      margin-top:70px;
+    }
+
+    .karta{
+      background:black;
+      padding:30px;
+      border-radius:15px;
+      width:220px;
+      text-align:center;
+    }
+
+    .karta{
+      margin-bottom:10px;
+      font-size:35px;
+    }
+
+    .quti{
+      padding:100px 80px;
+      background:white;
+    }
+
+    .qutining-sarlavhasi{
+      text-align:center;
+      font-size:45px;
+      margin-bottom:60px;
+    }
+
+    .davlatlar{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:50px;
+      margin-bottom:100px;
+    }
+
+    .xarita{
+      width:350px;
+    }
+
+    .davlatlarning-matini h2{
+      font-size:45px;
+      margin-bottom:20px;
+    }
+
+    .davlatlarning-matini{
+      color:gray;
+    }
+
+    .shtatlar{
+      display:flex;
+      justify-content:center;
+      gap:40px;
+      margin-top:60px;
+    }
+
+    .korobka{
+      width:120px;
+      background:purple;
+      border-radius:10px 10px 0 0;
+    }
+
+    .kichkina{
+      height:120px;
+    }
+
+    .orta{
+      height:220px;
+    }
+
+    .katta{
+      height:320px;
+      background:orange;
+    }
+
+
+    .nimaga{
+      padding:100px 80px;
+    }
+
+    .nimaga h1{
+      font-size:45px;
+      margin-bottom:50px;
+    }
+
+    .nimaganing-qutisi{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:40px;
+      margin-bottom:80px;
+    }
+
+    .nimaganing-qutisi img{
+      width:500px;
+      border-radius:15px;
+    }
+
+    .nimaganing-qutisi h2{
+      margin-bottom:15px;
+      font-size:35px;
+    }
+
+    .nimaganing-matini p{
+      color:gray;
+      line-height:28px;
+    }
+
+
+    .tovarlar{
+      padding:100px 80px;
+      background:white;
+    }
+
+    .tovarlani-kartalari{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+
+      margin-top:50px;
+    }
+
+    .tovarlar{
+      background:white;
+      width:220px;
+      padding:25px;
+      border-radius:15px;
+      text-align:center;
+    }
+
+    .tovarning-rasmi img{
+      width:100px;
+      margin-bottom:20px;
+    }
+
+    .tovarlar-matini h3{
+      margin-bottom:10px;
+    }
+
+    .tovarlar-matini p{
+      color:gray;
+    }
+
+
+
+    .qora-rang{
+      background:black;
+      color:white;
+      padding:80px;
+      text-align:center;
+    }
+
+    .qora-rang h1{
+      font-size:45px;
+      margin-bottom:20px;
+    }
+
+    .qora-rang p{
+      font-size:22px;
+    }
+
+
+
+    .joy{
+      padding:100px 80px;
+      text-align:center;
+      background:white;
+    }
+
+    .joy h1{
+      font-size:45px;
+      margin-bottom:60px;
+    }
+
+    .joy img{
+      width:700px;
+      max-width:100%;
+    }
+
+    .prosto-rasm{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+
+    }
+    
+    .silka{
+      text-decoration: none;
+      color: white;
+    }
